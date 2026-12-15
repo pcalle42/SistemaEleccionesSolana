@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@votaciones/zk-protocol": "workspace:*",
-    "snarkjs": "0.7.6"
+    "snarkjs": "0.8.0"
   },
   "devDependencies": {
     "@types/node": "catalog:",

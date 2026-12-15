@@ -24,7 +24,7 @@
     "zk:verify-artifacts": "node scripts/verify-artifacts.mjs"
   },
   "dependencies": {
-    "@noble/hashes": "2.4.0",
+    "@noble/hashes": "2.5.0",
     "circomlibjs": "0.1.7"
   },
   "devDependencies": {
@@ -34,7 +34,7 @@
     "@votaciones/config-typescript": "workspace:*",
     "circomlib": "2.0.5",
     "prettier": "3.9.6",
-    "snarkjs": "0.7.6",
+    "snarkjs": "0.8.0",
     "typescript": "catalog:",
     "vitest": "catalog:"
   }
